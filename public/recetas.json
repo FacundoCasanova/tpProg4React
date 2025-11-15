@@ -1,0 +1,168 @@
+[
+  {
+    "id": 1,
+    "titulo": "Pasta Carbonara",
+    "descripcion": "Receta clásica italiana de pasta con salsa cremosa de huevo y panceta",
+    "imagen": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=400",
+    "tiempoPreparacion": "30 minutos",
+    "dificultad": "Media",
+    "porciones": 4,
+    "ingredientes": [
+      { "cantidad": "400", "unidad": "g", "nombre": "Spaghetti" },
+      { "cantidad": "200", "unidad": "g", "nombre": "Panceta o tocino" },
+      { "cantidad": "4", "unidad": "unidades", "nombre": "Huevos" },
+      { "cantidad": "100", "unidad": "g", "nombre": "Queso parmesano rallado" },
+      { "cantidad": "1K", "unidad": "pizca", "nombre": "Pimienta negra" },
+      { "cantidad": "1", "unidad": "pizca", "nombre": "Sal" }
+    ],
+    "pasos": [
+      "Cocinar la pasta en agua hirviendo con sal hasta que esté al dente",
+      "Mientras tanto, cortar la panceta en cubos pequeños y dorarla en una sartén",
+      "Batir los huevos con el queso parmesano rallado y pimienta",
+      "Escurrir la pasta reservando un poco del agua de cocción",
+      "Mezclar la pasta caliente con la panceta fuera del fuego",
+      "Agregar la mezcla de huevo y queso, mezclando rápidamente",
+      "Si es necesario, agregar un poco del agua de cocción para crear una salsa cremosa",
+      "Servir inmediatamente con más queso parmesano y pimienta"
+    ],
+    "categoria": "Platos Principales"
+  },
+  {
+    "id": 2,
+    "titulo": "Ensalada César",
+    "descripcion": "Ensalada fresca con lechuga romana, crutones caseros y aderezo césar",
+    "imagen": "https://images.unsplash.com/photo-1546793665-c74683f339c1?w=400",
+    "tiempoPreparacion": "20 minutos",
+    "dificultad": "Fácil",
+    "porciones": 2,
+    "ingredientes": [
+      { "cantidad": "1", "unidad": "unidad", "nombre": "Lechuga romana grande" },
+      { "cantidad": "100", "unidad": "g", "nombre": "Pechuga de pollo" },
+      { "cantidad": "50", "unidad": "g", "nombre": "Queso parmesano" },
+      { "cantidad": "2", "unidad": "tazas", "nombre": "Crutones" },
+      { "cantidad": "4", "unidad": "cucharadas", "nombre": "Aderezo césar" }
+    ],
+    "pasos": [
+      "Lavar y secar la lechuga romana",
+      "Cortar la lechuga en trozos medianos",
+      "Cocinar la pechuga de pollo a la plancha y cortarla en tiras",
+      "En un bowl grande, mezclar la lechuga con el aderezo",
+      "Agregar el pollo, crutones y queso parmesano",
+      "Mezclar bien y servir inmediatamente"
+    ],
+    "categoria": "Ensaladas"
+  },
+  {
+    "id": 3,
+    "titulo": "Guacamole Clásico",
+    "descripcion": "Dip de palta (aguacate) fresco y fácil, perfecto para snacks o acompañar tacos.",
+    "imagen": "https://www.jamieoliverenespañol.com/wp-content/uploads/2023/09/guacamole-jamie-oliver-e1693753476359-696x547.webp",
+    "tiempoPreparacion": "15 minutos",
+    "dificultad": "Fácil",
+    "porciones": 4,
+    "ingredientes": [
+      { "cantidad": "3", "unidad": "unidades", "nombre": "Paltas (aguacates) maduras" },
+      { "cantidad": "1", "unidad": "unidad", "nombre": "Cebolla morada pequeña" },
+      { "cantidad": "1", "unidad": "unidad", "nombre": "Tomate" },
+      { "cantidad": "1", "unidad": "puñado", "nombre": "Cilantro fresco" },
+      { "cantidad": "1", "unidad": "unidad", "nombre": "Jugo de lima (o limón)" },
+      { "cantidad": "1", "unidad": "pizca", "nombre": "Sal" }
+    ],
+    "pasos": [
+      "Picar finamente la cebolla morada, el tomate y el cilantro.",
+      "Cortar las paltas por la mitad, quitar el carozo y pisar la pulpa en un bowl con un tenedor.",
+      "Agregar inmediatamente el jugo de lima para que no se oxide.",
+      "Incorporar la cebolla, el tomate y el cilantro picado.",
+      "Mezclar bien y sazonar con sal a gusto.",
+      "Servir con nachos o tostadas."
+    ],
+    "categoria": "Aperitivos"
+  },
+  {
+    "id": 4,
+    "titulo": "Pollo al Curry Rápido",
+    "descripcion": "Un plato sabroso y aromático con salsa cremosa de curry y coco, listo en poco tiempo.",
+    "imagen": "https://d36fw6y2wq3bat.cloudfront.net/recipes/pollo-al-curry-con-col-rizada/900/pollo-al-curry-con-col-rizada_version_1698724941.jpg",
+    "tiempoPreparacion": "35 minutos",
+    "dificultad": "Media",
+    "porciones": 4,
+    "ingredientes": [
+      { "cantidad": "500", "unidad": "g", "nombre": "Pechuga de pollo" },
+      { "cantidad": "1", "unidad": "unidad", "nombre": "Cebolla" },
+      { "cantidad": "2", "unidad": "dientes", "nombre": "Ajo" },
+      { "cantidad": "1", "unidad": "cucharada", "nombre": "Curry en polvo" },
+      { "cantidad": "400", "unidad": "ml", "nombre": "Leche de coco" },
+      { "cantidad": "200", "unidad": "g", "nombre": "Tomate triturado" },
+      { "cantidad": "1", "unidad": "cucharada", "nombre": "Aceite de oliva" }
+    ],
+    "pasos": [
+      "Cortar el pollo en cubos y picar la cebolla y el ajo.",
+      "Calentar el aceite en una sartén grande y dorar el pollo. Retirar y reservar.",
+      "En la misma sartén, rehogar la cebolla y el ajo hasta que estén blandos.",
+      "Agregar el curry en polvo y cocinar por 1 minuto.",
+      "Incorporar el tomate triturado y la leche de coco. Mezclar bien.",
+      "Volver a poner el pollo en la sartén y cocinar a fuego lento por 15-20 minutos.",
+      "Servir caliente, idealmente con arroz basmati."
+    ],
+    "categoria": "Platos Principales"
+  },
+  {
+    "id": 5,
+    "titulo": "Guiso de Lentejas Casero",
+    "descripcion": "Un plato de cuchara reconfortante, nutritivo y lleno de sabor, ideal para días fríos.",
+    "imagen": "https://www.ciudad.com.ar/resizer/v2/el-secreto-para-preparar-un-guiso-de-lentejas-con-el-clasico-sabor-casero-FQ4XJI3S55CPBOAWJUFSCJZVVM.jpg?auth=1330d3fe6f7d32441064682d32a049553e63f73feb15c32e12eedb683e5647c7&width=1440",
+    "tiempoPreparacion": "1 hora",
+    "dificultad": "Media",
+    "porciones": 6,
+    "ingredientes": [
+      { "cantidad": "400", "unidad": "g", "nombre": "Lentejas (crudas)" },
+      { "cantidad": "1", "unidad": "unidad", "nombre": "Cebolla" },
+      { "cantidad": "1", "unidad": "unidad", "nombre": "Pimiento rojo" },
+      { "cantidad": "2", "unidad": "unidades", "nombre": "Zanahorias" },
+      { "cantidad": "100", "unidad": "g", "nombre": "Panceta" },
+      { "cantidad": "1", "unidad": "unidad", "nombre": "Chorizo colorado" },
+      { "cantidad": "1", "unidad": "litro", "nombre": "Caldo de verduras" },
+      { "cantidad": "1", "unidad": "cucharadita", "nombre": "Pimentón dulce" }
+    ],
+    "pasos": [
+      "Picar la cebolla, el pimiento y las zanahorias en cubos pequeños.",
+      "Cortar la panceta y el chorizo.",
+      "En una olla grande, dorar la panceta y el chorizo.",
+      "Agregar las verduras picadas y rehogar hasta que estén tiernas.",
+      "Añadir el pimentón y remover.",
+      "Incorporar las lentejas escurridas y el caldo de verduras.",
+      "Cocinar a fuego lento durante 40-50 minutos o hasta que las lentejas estén tiernas.",
+      "Rectificar de sal y pimienta."
+    ],
+    "categoria": "Platos Principales"
+  },
+  {
+    "id": 6,
+    "titulo": "Brownie Húmedo de Chocolate",
+    "descripcion": "El brownie perfecto: húmedo por dentro, con una capa crocante por fuera y mucho sabor a chocolate.",
+    "imagen": "https://i.pinimg.com/736x/dc/f4/41/dcf4412959e1f3fe4fe75287521ce652.jpg",
+    "tiempoPreparacion": "45 minutos",
+    "dificultad": "Fácil",
+    "porciones": 8,
+    "ingredientes": [
+      { "cantidad": "200", "unidad": "g", "nombre": "Chocolate semi-amargo" },
+      { "cantidad": "150", "unidad": "g", "nombre": "Manteca (mantequilla)" },
+      { "cantidad": "200", "unidad": "g", "nombre": "Azúcar" },
+      { "cantidad": "3", "unidad": "unidades", "nombre": "Huevos" },
+      { "cantidad": "100", "unidad": "g", "nombre": "Harina" },
+      { "cantidad": "50", "unidad": "g", "nombre": "Nueces (opcional)" }
+    ],
+    "pasos": [
+      "Precalentar el horno a 180°C.",
+      "Derretir el chocolate y la manteca a baño maría o en microondas.",
+      "En un bowl aparte, batir ligeramente los huevos con el azúcar.",
+      "Incorporar la mezcla de chocolate derretido a los huevos y azúcar.",
+      "Agregar la harina tamizada y mezclar con movimientos envolventes, lo justo y necesario.",
+      "Añadir las nueces picadas si se desea.",
+      "Verter la mezcla en un molde enmantecado y enharinado.",
+      "Hornear por 25-30 minutos. El centro debe quedar húmedo.",
+      "Dejar enfriar antes de cortar."
+    ],
+    "categoria": "Postres"
+  }
+]
