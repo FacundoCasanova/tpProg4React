@@ -1,16 +1,37 @@
-# React + Vite
+# Aplicación de Recetas - Facundo Casanova
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Descripción
+Trabajo Prácto de Programación IV.
+Una aplicación web de recetas de cocina que permite visualizar un catálogo de recetas y ver el detalle de cada una, creada con React, React Router y Material-UI.
 
-Currently, two official plugins are available:
+## Tecnologías Utilizadas
+- React 19.1.1
+- React Router DOM 7.8.2
+- Material-UI 7.3.2
+- Vite
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Instalación
 
-## React Compiler
+1. Clonar el repositorio.
+2. Instalar dependencias:
+   ```bash
+   npm install
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+3. Ejecutar el proyecto:
+   npm run dev
+4. Abrir en el navegador: http://localhost:5173 (o el puerto que indique la terminal)
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Funcionalidades:
+
+Listado de recetas con cards responsivas.
+
+Detalle de cada receta con ingredientes y pasos.
+
+Navegación entre páginas.
+
+Manejo de estado de carga (loading) y rutas no encontradas (404)
+
+
+Nombre: Facundo Agustin Casanova Frutos
+Correo: casanovafacundoa@outlook.com.ar
